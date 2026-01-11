@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EU Roulette</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header__text">
+        <h1 class="title">
+          <span id="appTitle">EU Roulette</span> 🎡
+          <span class="badge" title="Language">🌍 <span id="langLabel">BG</span></span>
+        </h1>
+        <p class="sub" id="appSubtitle"></p>
+      </div>
+
+      <div class="controls stickyControls">
+        <button id="btnLang" type="button">🌐 BG / EN</button>
+        <button id="btnStart" class="primary" type="button">▶ Старт</button>
+        <button id="btnReset" class="danger" type="button">↻ Нулирай</button>
+      </div>
+    </header>
+
+    <div class="panel">
+      <div class="grid">
+        <section class="roulette">
+          <h2 class="roulette__title">
+            <span id="hCountry"></span>
+            <span class="pill pill--small">
+              <span id="stateCountryLabel"></span>
+              <strong id="stateCountry"></strong>
+            </span>
+          </h2>
+
+          <div class="meta">
+            <span id="pickedCountryLabel"></span>
+            <strong id="pickedCountry">—</strong>
+            <span id="pickedCountryFlag" class="flag" aria-hidden="true"></span>
+          </div>
+
+          <div class="wheel" aria-label="Country wheel">
+            <div class="marker"></div>
+            <ul id="countryList" class="items"></ul>
+          </div>
+
+          <div class="controls">
+            <button id="btnStopCountry" type="button" disabled>⏹ <span id="btnStopCountryTxt"></span></button>
+          </div>
+        </section>
+
+        <section class="roulette">
+          <h2 class="roulette__title">
+            <span id="hCity"></span>
+            <span class="pill pill--small">
+              <span id="stateCityLabel"></span>
+              <strong id="stateCity"></strong>
+            </span>
+          </h2>
+
+          <div class="meta">
+            <span id="pickedCityLabel"></span>
+            <strong id="pickedCity">—</strong>
+          </div>
+
+          <div class="wheel" aria-label="City wheel">
+            <div class="marker"></div>
+            <ul id="cityList" class="items"></ul>
+          </div>
+
+          <div class="controls">
+            <button id="btnStopCity" type="button" disabled>⏹ <span id="btnStopCityTxt"></span></button>
+          </div>
+        </section>
+      </div>
+
+      <div class="result">
+        <div class="pill">
+          <span id="finalCountryLabel"></span>
+          <span id="finalCountryFlag" class="flag" aria-hidden="true"></span>
+          <strong id="finalCountry">—</strong>
+        </div>
+        <div class="pill">
+          <span id="finalCityLabel"></span>
+          <strong id="finalCity">—</strong>
+        </div>
+        <div class="pill">
+          <span id="finalStatusLabel"></span>
+          <span id="finalStatus">—</span>
+        </div>
+      </div>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <p class="note" id="noteText"></p>
+    </div>
+  </div>
+
+  <!-- i18n -->
+  <script src="./i18n/bg.js"></script>
+  <script src="./i18n/en.js"></script>
+
+  <!-- data + app -->
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

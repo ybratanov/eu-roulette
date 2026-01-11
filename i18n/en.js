@@ -1,0 +1,35 @@
+window.I18N_EN = {
+    app_title: "EU Roulette",
+    app_subtitle: "Press “Start”, then “STOP” for a country, then “STOP” for a city. Congrats at the end!",
+    btn_lang: "BG / EN",
+    btn_start: "Start",
+    btn_reset: "Reset",
+    h_country: "1) Roulette: EU Countries",
+    h_city: "2) Roulette: Cities",
+    state_label: "State:",
+    picked_label: "Pick:",
+    btn_stop_country: "Stop (country)",
+    btn_stop_city: "Stop (city)",
+    final_country: "Country:",
+    final_city: "City:",
+    final_status: "Status:",
+    status_done: "Done ✅",
+    status_pick_city: "Pick a city…",
+    status_pick_country: "Pick a country…",
+    state_ready: "ready",
+    state_wait_country: "waiting for country",
+    state_spinning: "spinning…",
+    state_selected: "selected ✅",
+    city_selected: "selected ✅",
+    note: "Note: the city lists are sample ‘major cities’. If you want, we can switch to top-20 by population per country.",
+    toast_missing: "No city list found for this country (missing data).",
+    toast_win: (city, country) => `🎉 Congrats! Your city is: ${city} (${country})`,
+    countryNames: {
+      "Австрия":"Austria","Белгия":"Belgium","България":"Bulgaria","Хърватия":"Croatia","Кипър":"Cyprus","Чехия":"Czechia",
+      "Дания":"Denmark","Естония":"Estonia","Финландия":"Finland","Франция":"France","Германия":"Germany","Гърция":"Greece",
+      "Унгария":"Hungary","Ирландия":"Ireland","Италия":"Italy","Латвия":"Latvia","Литва":"Lithuania","Люксембург":"Luxembourg",
+      "Малта":"Malta","Нидерландия":"Netherlands","Полша":"Poland","Португалия":"Portugal","Румъния":"Romania","Словакия":"Slovakia",
+      "Словения":"Slovenia","Испания":"Spain","Швеция":"Sweden"
+    }
+  };
+  
